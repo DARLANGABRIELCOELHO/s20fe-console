@@ -72,6 +72,7 @@ As duas primeiras ainda **não foram testadas** neste projeto.
 - **[Kura](https://github.com/NookieAI/kura) (NookieAI)**: gerenciador de bibliotecas PlayStation (PS1, PS2, PSP). Lê cabeçalhos reais de ISOs, PKGs e CSOs (identifica Title ID, SFO e versão sem depender do nome do arquivo) e permite transferência organizada pela rede local.
 - **[ARMSX2](https://github.com/ARMSX2/ARMSX2)**: fork do PCSX2 para ARM64, de código aberto (GPL-3.0) e em desenvolvimento ativo. **Testado e trocado pelo NetherSX2** neste aparelho: no Guitar Hero III, o ARMSX2 2.8.4 ficou entre 29% e 79% de velocidade, contra 99% de média no NetherSX2 2.2n (OpenGL e sem prender threads em núcleos). Vale testar de novo em versões futuras.
 - **Drivers Mesa Turnip (Adreno 650)**: para emuladores com suporte a driver Vulkan customizável (como Eden e NetherSX2-Turnip), o uso de builds recentes do Turnip entrega ganhos expressivos de estabilidade e renderização gráfica em comparação ao driver proprietário da Qualcomm.
+  - Para comparar versões, guarde o ZIP que já funciona e teste a mesma cena do jogo. O [Driver Driver](https://github.com/chosen-man/driver-driver) é uma opção gratuita para acompanhar os lançamentos no GitHub e organizar os ZIPs por autor. No emulador, importe o arquivo compatível com o Adreno 650 sem descompactar. Se piorar, volte ao driver anterior ou ao do sistema.
 
 ## Próximos passos
 
